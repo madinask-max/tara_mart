@@ -44,7 +44,7 @@ class _OfferBannerState extends State<OfferBanner> {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: 210,
+      height: 110,
       child: Column(
         children: [
           Expanded(
