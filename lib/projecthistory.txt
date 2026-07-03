@@ -1,0 +1,21 @@
+✅ Step 1
+category_model.dart
+(Defines the blueprint of a category)
+
+        ↓
+
+✅ Step 2
+categories.dart
+(Stores all category data)
+
+        ↓
+
+✅ Step 3
+tara_card.dart
+(Builds a beautiful reusable card)
+
+        ↓
+
+✅ Step 4
+category_grid.dart
+(Automatically creates cards using GridView.builder)

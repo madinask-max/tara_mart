@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tara_mart/screens/home/home_screen.dart';
 
 import 'screens/splash/splash_screen.dart';
 import 'theme/app_theme.dart';
@@ -16,7 +17,7 @@ class TaraMartApp extends StatelessWidget {
       title: "TARA Mart",
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
-      home: const SplashScreen(),
+      home: const HomeScreen(),
     );
   }
 }
